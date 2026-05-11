@@ -1,0 +1,38 @@
+@import "primeicons/primeicons.css";
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  position: relative;
+  font-family:Helvetica, Arial, sans-serif;
+}
+
+html, body{
+  height: 100%;
+}
+
+#app{
+  background-color: #1D1D1D;
+  width: 100%;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.main-container{
+  display: flex;
+  height: 100%;
+}
+
+.tab-container{
+  height: 100vh;
+  width: 100%;
+}
+
+.panels{
+  height: 100vh;
+}
+
+.p-tablist-tab-list{
+  margin-bottom: 0.5rem !important;
+}

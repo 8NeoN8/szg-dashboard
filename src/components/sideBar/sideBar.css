@@ -1,0 +1,50 @@
+.side-bar{
+  background-color: red;
+  padding: 0.2rem;
+  width: 12rem;
+  height: 90vh;
+  max-height: 100%;
+}
+
+.side-bar-search{
+  width: 100%;
+}
+
+.tournament-search-result{
+  height: 30vh;
+  overflow: hidden;
+  overflow-y: auto;
+}
+
+.tournament-item, .set-item{
+  background-color: gray;
+  text-align: left;
+  padding: 0 0.2rem;
+}
+
+.tournament-item:hover, .set-item:hover{
+  cursor: pointer;
+}
+
+.item-highlight{
+  border: 2px solid yellow;
+}
+
+.ske{
+  margin-top: 0.2rem;
+  margin-bottom: 0.3rem;
+  width: 100%;
+}
+
+.set-search-result{
+  height: fit-content;
+  max-height: 31.5rem;
+}
+
+.list-box{
+  height: 100% !important;
+}
+
+.p-listbox-list-container{
+  height: 30rem !important;
+}
